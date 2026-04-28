@@ -24,7 +24,7 @@ jobs:
         run: chmod +x resourceTrackerUsage.sh
 
       - name: Run AWS usage tracker script
-        run: ./awsResTrack/resourceTrackerUsage.sh > resource_usage.log 2>&1
+        run: ./resourceTrackerUsage.sh > resource_usage.log 2>&1
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
