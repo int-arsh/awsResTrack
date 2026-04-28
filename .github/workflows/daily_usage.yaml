@@ -21,7 +21,7 @@ jobs:
           aws-region: ${{ secrets.AWS_REGION }}
 
       - name: Make script executable
-        run: chmod +x awsResTrack/resourceTrackerUsage.sh
+        run: chmod +x resourceTrackerUsage.sh
 
       - name: Run AWS usage tracker script
         run: ./awsResTrack/resourceTrackerUsage.sh > resource_usage.log 2>&1
